@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Mike Louie M. Orbe — IT Specialist and web developer (RFID, access control, full-stack). Portfolio, projects, and contact.">
+	<title>Mike Louie Orbe · Web Developer</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/main.css">
+	<script>document.documentElement.classList.toggle('dark', localStorage.getItem('theme') === 'dark');</script>
+</head>
+<body>
+	<div id="progress-container"><div id="progress-bar"></div></div>
+	<canvas id="bg-particles" aria-hidden="true"></canvas>
+	<header class="site-header" role="banner">
+		<nav class="container nav" aria-label="Primary">
+			<a href="#hero" class="logo" aria-label="Go to top">MLO</a>
+			<ul class="nav-links">
+				<li><a href="#about">About</a></li>
+				<li><a href="#experience">Experience</a></li>
+				<li><a href="#education">Education</a></li>
+				<li><a href="#tech-stack">Tech</a></li>
+				<li><a href="#professional-skills">Skills</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+			<button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+				<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9 7 7 0 0 0 9 9Z" stroke="currentColor" stroke-width="1.5"/></svg>
+			</button>
+		</nav>
+	</header>
+	<main id="hero" class="hero container" role="main">
+		<div class="hero-content">
+			<p class="eyebrow">Hello, I'm Mike Louie Orbe</p>
+			<h1 class="headline">
+				<span>I build </span>
+				<span class="typed" aria-live="polite">clean and interactive websites</span>
+			</h1>
+			<p class="subhead">IT Specialist and web developer focused on RFID and access control systems, full-stack delivery, and clear, maintainable interfaces.</p>
+			<div class="cta">
+				<a href="#projects" class="btn primary">
+					<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.5"/>
+						<path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.5"/>
+						<path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.5"/>
+					</svg>
+					View Projects
+				</a>
+				<a href="#contact" class="btn ghost">
+					<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+						<path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="1.5"/>
+						<polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="1.5"/>
+					</svg>
+					Contact Me
+				</a>
+			</div>
+		</div>
+		<div class="hero-visual" data-parallax="0.2" role="img" aria-label="Abstract decorative shapes">
+			<div class="floating-elements">
+				<div class="floating-shape shape-1"></div>
+				<div class="floating-shape shape-2"></div>
+				<div class="floating-shape shape-3"></div>
+			</div>
+		</div>
+	</main>
+	<section id="about" class="section container reveal">
+		<h2 class="section-title">About Me</h2>
+		<div class="about-grid">
+			<div>
+				<h3 class="subsection-title">Profile</h3>
+				<p class="section-text">I am an IT Specialist and Web Developer with hands-on experience in RFID systems, access control integration, and full-stack web development. I have built real-world solutions such as vehicle tracking systems and inventory management platforms with analytics reporting.</p>
+				<p class="section-text">I am passionate about solving technical problems, working on both hardware and software systems, and continuously improving my skills to deliver efficient and scalable solutions.</p>
+			</div>
+			<div class="card" aria-label="Contact snapshot">
+				<h4 class="subsection-title">Contact</h4>
+				<dl class="info-dl">
+					<dt>Name</dt>
+					<dd>Mike Louie M. Orbe</dd>
+					<dt>Email</dt>
+					<dd><a href="mailto:mikeorbe081020@gmail.com">mikeorbe081020@gmail.com</a></dd>
+					<dt>Website</dt>
+					<dd><a href="https://github.com/Mikelouie10">https://github.com/Mikelouie10</a></dd>
+					<dt>Phone</dt>
+					<dd>0991-618-7930</dd>
+					<dt>Location</dt>
+					<dd>Muntinlupa, Philippines</dd>
+				</dl>
+			</div>
+		</div>
+	</section>
+	<section id="experience" class="section container reveal">
+		<h2 class="section-title">Work Experience</h2>
+		<article class="card experience-card">
+			<p class="experience-meta">2025 · Muntinlupa, Philippines</p>
+			<h3 class="experience-title">IT Specialist</h3>
+			<p class="experience-org">Altech Autogate Philippines Inc.</p>
+			<ul class="resume-list section-text">
+				<li>Programmed and configured RFID cards, readers, and access control systems</li>
+				<li>Installed and wired car barrier systems using Raspberry Pi and relay modules</li>
+				<li>Set up Wi-Fi extenders using fiber optics and media converters</li>
+				<li>Provided onsite and remote troubleshooting support</li>
+				<li>Delivered field technical support to clients</li>
+			</ul>
+		</article>
+	</section>
+	<section id="education" class="section container reveal">
+		<h2 class="section-title">Education</h2>
+		<div class="education-grid">
+			<article class="card">
+				<h3 class="subsection-title">Bachelor of Science in Information Technology</h3>
+				<p class="experience-org">Pamantasan ng Lungsod ng Muntinlupa</p>
+				<p class="section-text muted-tight">2021 – 2025</p>
+			</article>
+			<article class="card">
+				<h3 class="subsection-title">ICT Strand</h3>
+				<p class="experience-org">Cupang Senior High School</p>
+				<p class="section-text muted-tight">2020 – 2021</p>
+			</article>
+		</div>
+	</section>
+	<section id="tech-stack" class="section container reveal">
+		<h2 class="section-title">Tech Stack</h2>
+		<p class="section-lead">Tools and technologies I use day to day. Listed once here to keep the rest of the site concise.</p>
+		<div class="tech-stack-grid">
+			<div class="card tech-stack-card">
+				<h3 class="tech-stack-label">Programming</h3>
+				<p class="section-text muted-tight">C++, Java, PHP</p>
+			</div>
+			<div class="card tech-stack-card">
+				<h3 class="tech-stack-label">Web</h3>
+				<p class="section-text muted-tight">HTML, CSS, JavaScript</p>
+			</div>
+			<div class="card tech-stack-card">
+				<h3 class="tech-stack-label">Frameworks / runtime</h3>
+				<p class="section-text muted-tight">Node.js, React</p>
+			</div>
+			<div class="card tech-stack-card">
+				<h3 class="tech-stack-label">Database</h3>
+				<p class="section-text muted-tight">SQL, MySQL</p>
+			</div>
+			<div class="card tech-stack-card">
+				<h3 class="tech-stack-label">Tools</h3>
+				<p class="section-text muted-tight">Git, XAMPP, phpMyAdmin</p>
+			</div>
+			<div class="card tech-stack-card">
+				<h3 class="tech-stack-label">Other</h3>
+				<p class="section-text muted-tight">Microsoft Excel, Word</p>
+			</div>
+		</div>
+	</section>
+	<section id="professional-skills" class="section container reveal">
+		<h2 class="section-title">Skills &amp; Languages</h2>
+		<div class="skills-lang-grid">
+			<div class="card">
+				<h3 class="subsection-title">Skills</h3>
+				<p class="section-lead small-lead">Professional strengths (see Tech Stack for languages and tools).</p>
+				<ul class="resume-list section-text">
+					<li>RFID systems and access control integration</li>
+					<li>Full-Stack Web Development</li>
+					<li>Network setup (fiber optics, media converters)</li>
+					<li>Troubleshooting and technical support</li>
+					<li>System deployment and field support</li>
+					<li>System implementation and configuration</li>
+					<li>Fast learner with ability to quickly adapt to new technologies and environments</li>			
+					<li>Highly adaptable and open to learning new tools, systems, and workflows</li>
+		<li>Eager to learn and continuously improve technical skills</li>
+				</ul>
+			</div>
+			<div class="card">
+				<h3 class="subsection-title">Languages</h3>
+				<ul class="resume-list section-text lang-list">
+					<li>English</li>
+					<li>Filipino</li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<section id="projects" class="section container reveal">
+		<h2 class="section-title">Projects</h2>
+		<p class="section-lead">Selected work. Click a photo for a full-screen preview with next/previous controls; use <strong>View details</strong> for context and impact.</p>
+		<div class="grid projects-grid">
+			<article class="card project" data-title="Vehicle Service Tracking System (Ford Alabang)" data-role="Web Developer (Intern)" data-tech="HTML, CSS, JavaScript, SQL" data-description="Developed a web-based vehicle service tracking system with real-time status updates. The system supports SDD and non-SDD workflows and includes role-based access control for efficient appointment management." data-features="Real-time status board for vehicle services|Role-based user access|Appointment tracking and management" data-impact="Improved monitoring and efficiency of vehicle service operations." data-images="ProjectsImage/fordalAlabangImage/0a60ef51-7dbf-4198-b229-e4fe40d9a0c4.jpg,ProjectsImage/fordalAlabangImage/19b5fbd6-70b4-443f-8b66-b01264425331.jpg,ProjectsImage/fordalAlabangImage/79cbfc55-380b-44cb-be76-c86c03f85208.jpg,ProjectsImage/fordalAlabangImage/9bcdd113-2a99-4427-83c8-a4148aee7311.jpg,ProjectsImage/fordalAlabangImage/c46d648c-15a4-4acf-9f78-f5295a9b443e.jpg,ProjectsImage/fordalAlabangImage/c8f66d1c-0fe2-40c8-837e-78f20aa50bf9.jpg">
+				<div class="project-image-container">
+					<button type="button" class="project-image-hit" aria-label="Open image preview for Ford Alabang project"></button>
+					<img loading="lazy" src="ProjectsImage/fordalAlabangImage/0a60ef51-7dbf-4198-b229-e4fe40d9a0c4.jpg" alt="Vehicle service tracking system at Ford Alabang" class="project-image"/>
+					<div class="project-overlay" aria-hidden="true">
+						<span class="project-overlay-hint">Click to enlarge</span>
+					</div>
+				</div>
+				<div class="project-content">
+					<h3>Vehicle Service Tracking · Ford Alabang</h3>
+					<p>Internship delivery: live service board, SDD / non-SDD flows, and role-aware scheduling for the service lane.</p>
+					<div class="project-features">
+						<span class="feature">Status board</span>
+						<span class="feature">RBAC</span>
+						<span class="feature">Appointments</span>
+					</div>
+					<div class="project-links">
+						<button class="btn small project-open" type="button">
+							<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M15 3h6v6" stroke="currentColor" stroke-width="1.5"/>
+								<path d="M10 14L21 3" stroke="currentColor" stroke-width="1.5"/>
+								<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="1.5"/>
+							</svg>
+							View details
+						</button>
+					</div>
+				</div>
+			</article>
+
+			<article class="card project" data-title="Inventory Management System with Analytics (Thesis)" data-role="Second Main Developer" data-tech="HTML, CSS, JavaScript, SQL, GitHub" data-description="Built an inventory management system with descriptive and prescriptive analytics reporting to help businesses make data-driven decisions." data-features="Inventory tracking and management|Analytics reports (descriptive and prescriptive)|Version control using GitHub for collaboration" data-impact="Enhanced decision-making through data visualization and reporting." data-images="ProjectsImage/hfcImage/474729520_478051151806984_4292108063468168906_n.png,ProjectsImage/hfcImage/474811465_914815797490223_800928343011942707_n.png,ProjectsImage/hfcImage/474811465_2925424597616375_2264525272219579916_n.png,ProjectsImage/hfcImage/474811465_1855203945218777_3225972338174699193_n.png,ProjectsImage/hfcImage/490983627_1005631944874001_4019497512249886218_n.jpg,ProjectsImage/hfcImage/490063929_2430544673972626_8771461729266969423_n.jpg">
+				<div class="project-image-container">
+					<button type="button" class="project-image-hit" aria-label="Open image preview for thesis inventory project"></button>
+					<img loading="lazy" src="ProjectsImage/hfcImage/490063929_2430544673972626_8771461729266969423_n.jpg" alt="Inventory management system with analytics" class="project-image"/>
+					<div class="project-overlay" aria-hidden="true">
+						<span class="project-overlay-hint">Click to enlarge</span>
+					</div>
+				</div>
+				<div class="project-content">
+					<h3>Inventory &amp; analytics · Thesis</h3>
+					<p>Thesis build focused on stock accuracy, descriptive and prescriptive views, and disciplined collaboration on GitHub.</p>
+					<div class="project-features">
+						<span class="feature">Inventory</span>
+						<span class="feature">Analytics</span>
+						<span class="feature">GitHub workflow</span>
+					</div>
+					<div class="project-links">
+						<button class="btn small project-open" type="button">
+							<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path d="M15 3h6v6" stroke="currentColor" stroke-width="1.5"/>
+								<path d="M10 14L21 3" stroke="currentColor" stroke-width="1.5"/>
+								<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="1.5"/>
+							</svg>
+							View details
+						</button>
+					</div>
+				</div>
+			</article>
+
+			
+		</div>
+	</section>
+
+	<!-- Project detail modal -->
+	<div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" style="display:none">
+		<div class="modal-backdrop" data-close-modal></div>
+		<div class="modal-dialog modal-dialog--project" role="document">
+			<button class="icon-btn modal-close" aria-label="Close" title="Close" data-close-modal>
+				<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.5"/></svg>
+			</button>
+			<h3 id="project-modal-title" class="modal-project-title"></h3>
+			<p id="project-modal-role" class="modal-project-role"></p>
+			<p id="project-modal-tech" class="modal-project-tech"></p>
+			<p id="project-modal-desc" class="section-text modal-project-desc"></p>
+			<h4 id="project-modal-features-heading" class="modal-subheading">Key features</h4>
+			<ul id="project-modal-features" class="resume-list section-text"></ul>
+			<h4 id="project-modal-impact-heading" class="modal-subheading">Impact</h4>
+			<p id="project-modal-impact" class="section-text"></p>
+			<h4 id="project-modal-gallery-heading" class="modal-subheading">Gallery <span class="modal-hint">(click a thumb to preview)</span></h4>
+			<div id="project-modal-gallery" class="modal-gallery"></div>
+		</div>
+	</div>
+
+	<!-- Image lightbox -->
+	<div id="image-lightbox" class="image-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image preview" style="display:none">
+		<div class="lightbox-backdrop" data-lightbox-close></div>
+		<div class="lightbox-inner">
+			<button type="button" class="icon-btn lightbox-close" aria-label="Close preview" data-lightbox-close>
+				<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.5"/></svg>
+			</button>
+			<div class="lightbox-toolbar">
+				<button type="button" class="icon-btn lightbox-tool" id="lightbox-zoom-out" aria-label="Zoom out" title="Zoom out">−</button>
+				<button type="button" class="icon-btn lightbox-tool" id="lightbox-zoom-reset" aria-label="Reset zoom" title="Reset">1:1</button>
+				<button type="button" class="icon-btn lightbox-tool" id="lightbox-zoom-in" aria-label="Zoom in" title="Zoom in">+</button>
+			</div>
+			<button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+				<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+			</button>
+			<button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+				<svg class="icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+			</button>
+			<div class="lightbox-stage">
+				<div class="lightbox-frame" id="lightbox-frame">
+					<img src="" alt="" id="lightbox-img" class="lightbox-img"/>
+				</div>
+			</div>
+			<p id="lightbox-caption" class="lightbox-caption"></p>
+			<p id="lightbox-counter" class="lightbox-counter" aria-live="polite"></p>
+		</div>
+	</div>
+	<section id="contact" class="section container reveal contact">
+		<h2 class="section-title">Contact</h2>
+		<form class="contact-form" autocomplete="on">
+			<div class="form-row">
+				<label for="name">Name</label>
+				<input id="name" name="name" type="text" placeholder="Your name" required>
+			</div>
+			<div class="form-row">
+				<label for="email">Email</label>
+				<input id="email" name="email" type="email" placeholder="you@example.com" required>
+			</div>
+			<div class="form-row">
+				<label for="message">Message</label>
+				<textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+			</div>
+			<div class="form-actions">
+				<button type="submit" class="btn primary">Send Message</button>
+				<div class="socials" aria-label="Social links">
+					<a href="#" aria-label="GitHub" class="icon-btn">
+						<svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.58 2 12.24c0 4.5 2.87 8.32 6.84 9.67.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.7-2.78.62-3.37-1.37-3.37-1.37-.45-1.17-1.1-1.49-1.1-1.49-.9-.63.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.56 2.34 1.11 2.9.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 7.5c.85 0 1.7.12 2.5.35 1.9-1.32 2.74-1.05 2.74-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.95-2.35 4.82-4.59 5.07.36.31.68.92.68 1.86 0 1.34-.01 2.42-.01 2.75 0 .27.18.6.69.49A10.01 10.01 0 0 0 22 12.24C22 6.58 17.52 2 12 2Z" stroke="currentColor" stroke-width="1.2"/></svg>
+					</a>
+					<a href="#" aria-label="LinkedIn" class="icon-btn">
+						<svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M4 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4ZM3 8h2v13H3V8Zm6 0h2v2h.03c.28-.53 1.03-1.08 2.12-1.08C15.9 8 17 9.1 17 11.6V21h-2v-8c0-1.33-.45-2.23-1.6-2.23-.87 0-1.4.59-1.63 1.17-.08.19-.1.45-.1.72V21H9V8Z" stroke="currentColor" stroke-width="1.2"/></svg>
+					</a>
+					<a href="#" aria-label="Twitter" class="icon-btn">
+						<svg class="icon" viewBox="0 0 24 24" fill="none"><path d="M22 5.8c-.6.3-1.3.6-2 .7.7-.4 1.2-1.1 1.5-1.9-.7.4-1.5.8-2.3 1-1.4-1.6-3.8-1.7-5.3-.3-1 .9-1.4 2.2-1.1 3.5-3.1-.2-6-1.7-8-4.1-1 1.8-.5 4 1.2 5.2-.5 0-1-.2-1.5-.4 0 2 1.4 3.7 3.3 4.1-.4.1-.9.1-1.3 0 .4 1.6 1.9 2.8 3.6 2.8-1.3 1-2.9 1.6-4.5 1.6-.3 0-.6 0-.9-.1 1.7 1.1 3.7 1.7 5.7 1.7 6.8 0 10.6-5.7 10.3-10.8.7-.5 1.3-1.1 1.8-1.8Z" stroke="currentColor" stroke-width="1.2"/></svg>
+					</a>
+				</div>
+			</div>
+		</form>
+	</section>
+	<section id="ai-agent" class="section container reveal">
+		<h2 class="section-title">AI Agent Terminal</h2>
+		<div class="terminal-card">
+			<div class="terminal-header" aria-hidden="true">
+				<span class="dot close"></span>
+				<span class="dot min"></span>
+				<span class="dot max"></span>
+				<span class="title">Windows PowerShell</span>
+			</div>
+			<div class="terminal-body" role="region" aria-label="Interactive terminal">
+				<pre id="terminal-output" class="terminal-output" aria-live="polite"></pre>
+				<div class="terminal-input-row">
+					<span class="prompt">C:\\Users\\MikeLouie&gt;</span>
+					<input id="terminal-input" class="terminal-input" type="text" placeholder="type a command (help)" autocomplete="off" aria-label="Terminal command input">
+					<span class="cursor" aria-hidden="true">█</span>
+				</div>
+			</div>
+			<div class="terminal-shortcuts" aria-label="Command shortcuts">
+				<button class="chip" data-cmd="about">about</button>
+				<button class="chip" data-cmd="skills">skills</button>
+				<button class="chip" data-cmd="projects">projects</button>
+				<button class="chip" data-cmd="contact">contact</button>
+				<button class="chip" data-cmd="resume">resume</button>
+				<button class="chip" data-cmd="social">social</button>
+				<button class="chip" data-cmd="help">help</button>
+				<button class="chip" data-cmd="clear">clear</button>
+			</div>
+		</div>
+	</section>
+	<footer class="site-footer container">
+		<p>© <span id="year"></span> Mike Louie Orbe. All rights reserved.</p>
+	</footer>
+	<script src="js/main.js" defer></script>
+</body>
+</html>
